@@ -3,10 +3,10 @@ import { MdDeleteForever } from "react-icons/md";
 import { useEffect, useState } from "react";
 import {
     addTask,
-    deleteTask,
     clearAllTasks,
-    fetchTasksFromAPI,
-} from "../store";
+    deleteTask,
+} from "../features/tasks/tasksSlice";
+import { fetchTasksFromAPI } from "../features/tasks/tasksAPI";
 
 export const Todo = () => {
     const [userTask, setUserTask] = useState("");
